@@ -1,0 +1,200 @@
+    1  whoami
+    2  pwd
+    3  CLEAR
+    4  git config -- global user.Funda
+    5  cd desktop
+    6  pwd
+    7  ls
+    8  cd desktop
+    9  git config -- global user.FundaATC
+   10  git config -- global user.teamq 
+   11  cd desktop
+   12  cd SQL
+   13  pwd
+   14  ls
+   15  cd SQL
+   16  CD ..
+   17  cd ..
+   18  cd ..
+   19  cd ..
+   20  cd desktop
+   21  cd sql
+   22  ls
+   23  touch goit.txt
+   24  rm goit.txt
+   25  ls
+   26  rmdir Dersler
+   27  rm Dersler
+   28  clear
+   29  date
+   30  ls
+   31  git config --global user.FundaAtc
+   32  cd ..
+   33  git config --global user.FundaAtc
+   34  git config -- global user.fataca06@gmail.com
+   35  git config --global user.fataca06@gmail.com
+   36  pwd
+   37  cd sql
+   38  git init
+   39  git add .
+   40  git commit -m "ilk versiyon"
+   41  git remote add origin https://github.com/FundaAtc/Goit.git
+   42  git push -u origin master
+   43  git push -u origin main
+   44  git push -u origin master
+   45  git push -u origin master
+   46  git init
+   47  git add .
+   48  c
+   49  git commit -m "ilk versiyon"
+   50  clear
+   51  git config --global user.name "FundaAtc"
+   52  git config --global user.email "fataca06@gmail.com"
+   53  cd sql
+   54  git init
+   55  git add .
+   56  git commit -m "versiyon1"
+   57  git config --global user.email "fataca06@gmail.com"
+   58  git config --global user.name "FundaAtc"
+   59  git add .
+   60  git commit -m "vr2"
+   61  git remote add origin https://github.com/FundaAtc/Goit.git
+   62  git push -u origin main
+   63  git push -u origin master
+   64  git push -u origin master
+   65  ls
+   66  cd sql
+   67  git init
+   68  git add .
+   69  git commit -m "yeni versiyon"
+   70  cd SQL
+   71  CD ..
+   72  cd ..
+   73  cd SQL
+   74  git init
+   75  git add .
+   76  git commit -m "yeni versiyon"
+   77  PWD
+   78  cd SQL
+   79  git init
+   80  git add .
+   81  git commit -m "yeni versiyon"
+   82  git config --global user.name "FundaAtc"
+   83  git config --global user.email "fataca06@gmail.com"
+   84  git remote add origin https://github.com/FundaAtc/Goit.git
+   85  git push -u origin master
+   86  git push -u origin master
+   87  clear
+   88  git branch
+   89  git branch Funda
+   90  git branch
+   91  git branch Karan
+   92  git branch
+   93  git checkout Funda
+   94  git branch
+   95  git checkout master
+   96  git add .
+   97  git commit -m "master ilk commit"
+   98  git checkout Funda
+   99  git branch
+  100  git checkout Karan
+  101  git checkout Funda 
+  102  git checkout master 
+  103  git checkout master 
+  104  git checkout Funda
+  105  git checkout Karan
+  106  git add .
+  107  git commit -m "v1"
+  108  git checkout master 
+  109  git checkout Karan
+  110  git checkout master
+  111  git merge Karan
+  112  git checkout Karan
+  113  cd ..
+  114  git checkout Karan
+  115  git checkout Funda
+  116  git add .
+  117  git commit -m "v2"
+  118  git push
+  119  git push -u origin master
+  120  git remote add origin https://github.com/FundaAtc/Goit.git
+  121  git push -u origin master
+  122  git add .
+  123  git commit -m "v5"
+  124  cd SQL
+  125  git checkout Karan
+  126  git checkout master
+  127  git checkout --theirs Dersler.rtf
+  128  git add Dersler.rtf
+  129  git commit
+  130  git add Dersler.rtf SQL
+  131  git status
+  132  git push origin master
+  133  git push origin master
+  134  git add Dersler.md SQL
+  135  clear
+  136  git branch
+  137  git branch Funda
+  138  git branch Karan
+  139  git branch
+  140  cd SQL
+  141  GİT BRANCH
+  142  git branch
+  143  git branch Karan
+  144  git push
+  145  cd odevon
+  146  /.bash_history
+  147  git init
+  148  git add .
+  149  touch text_ignore.txt
+  150  git status
+  151  git add .
+  152  git commit -m "gorev1"
+  153  git push origin master
+  154  git clone https://github.com/FundaAtc/HW_10.git
+  155  git add .
+  156  git add .
+  157  clear
+  158  cd ..
+  159  git clone https://github.com/FundaAtc/HW_10.git
+  160  cd odev10
+  161  touch text_ignore.txt
+  162  git status
+  163  git add .
+  164  git commit -m "gorev1"
+  165  git push origin master
+  166  git push
+  167  git push --set-upstream origin master
+  168  git clone https://github.com/FundaAtc/HW_10.git
+  169  cd HW_10
+  170  touch text_ignore.txt
+  171  git status
+  172  git add .
+  173  git commit -m "gorev1 yapıldı"
+  174  git push origin master
+  175  cd HW_10
+  176  git init
+  177  git remote add origin https://github.com/FundaAtc/HW_10.git
+  178  git add .
+  179  git commit -m "odev 10 ilk gorev"
+  180  git push -u origin main
+  181  touch main_test.txt
+  182  git add .
+  183  git commit -m "gorev 2 tamamdır"
+  184  git push
+  185  git branch develop
+  186  git checkout develop
+  187  touch develop_test.txt
+  188  git add .
+  189  git commit -m "develop branchi ve boş dosyası oluşturuldu"
+  190  git status
+  191  git add .
+  192  git commit -m "görev 3 te başarılı sanırım"
+  193  git push -u origin develop
+  194  git checkout main
+  195  git merge develop
+  196  git log
+  197  git push
+  198  git pull origin main --rebase
+  199  git push origin main
+  200  history > command_list.csv
